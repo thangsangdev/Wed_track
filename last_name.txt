@@ -1,0 +1,16 @@
+commit ddd1219d30344007e04fb8c8889c752d7b9b33e6
+Author:     thangsangdev <sht7111@students.uc-bcf.edu.ph>
+AuthorDate: 2026-09-16 09:08:50 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-16 09:08:50 +0800
+
+    Initial commit
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..656233d
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1 @@
++# Wed_track
+\ No newline at end of file

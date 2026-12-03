@@ -1,0 +1,11 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial,sans-serif;
+    padding: 24px;
+    margin: 0;
+}
+
+#p1{
+    font-size: 16px;
+    line-height: 1.5;
+}
